@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Raw data files (sensitive/large)
+OrderTradesCombined_*.csv
+*Test Scenarios*.xlsx
+*.md
+!README.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Output (optional - uncomment to track results)
+# output/

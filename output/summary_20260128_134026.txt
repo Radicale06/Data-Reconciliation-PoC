@@ -1,0 +1,45 @@
+ORDER-TRADE RECONCILIATION RESULTS
+============================================================
+
+Timestamp: 20260128_134026
+Orders: 10, Trades: 33
+Matches: 7
+Unmatched: 0 orders, 23 trades
+
+MATCHES:
+------------------------------------------------------------
+
+#1: VX / Sell [1-to-1]
+  Orders: [211347334]
+  Trades: [161447334]
+  Reason: 1:1 match for order 211347334 and trade 161447334 with volume 1.0.
+
+#2: VX / Sell [many-to-many]
+  Orders: [210947334, 210247334]
+  Trades: [162947334, 162547334]
+  Reason: N:1 match for orders 210947334 (3.0) and 210247334 (2.0) aggregating to trade volumes 2.0 and 3.0.
+
+#3: VX / Sell [1-to-1]
+  Orders: [210447334]
+  Trades: [161647334]
+  Reason: 1:1 match for order 210447334 and trade 161647334 with volume 1.0.
+
+#4: VX / Sell [1-to-1]
+  Orders: [210547334]
+  Trades: [162347334]
+  Reason: 1:1 match for order 210547334 and trade 162347334 with volume 3.0.
+
+#5: VX / Sell [many-to-many]
+  Orders: [210647334, 210147334, 210847334]
+  Trades: [161147334, 161747334, 162647334]
+  Reason: N:1 match for orders 210647334 (1.0), 210147334 (1.0), and 210847334 (1.0) aggregating to trade volumes 1.0, 1.0, and 1.0.
+
+#6: VX / Sell [1-to-1]
+  Orders: [211147334]
+  Trades: [161947334]
+  Reason: 1:1 match for order 211147334 and trade 161947334 with volume 3.0.
+
+#7: VX / Sell [1-to-1]
+  Orders: [211047334]
+  Trades: [162447334]
+  Reason: 1:1 match for order 211047334 and trade 162447334 with volume 1.0.

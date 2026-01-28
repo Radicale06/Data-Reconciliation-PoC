@@ -1,0 +1,145 @@
+{
+  "matches": [
+    {
+      "product_code": "VX",
+      "side": "Sell",
+      "order_ids": [
+        211347334
+      ],
+      "trade_ids": [
+        161447334
+      ],
+      "match_type": "1-to-1",
+      "confidence": 1,
+      "reasoning": "1:1 match for order 211347334 and trade 161447334 with volume 1.0.",
+      "order_volume": 1.0,
+      "trade_volume": 1.0
+    },
+    {
+      "product_code": "VX",
+      "side": "Sell",
+      "order_ids": [
+        210947334,
+        210247334
+      ],
+      "trade_ids": [
+        162947334,
+        162547334
+      ],
+      "match_type": "many-to-many",
+      "confidence": 1,
+      "reasoning": "N:1 match for orders 210947334 (3.0) and 210247334 (2.0) aggregating to trade volumes 2.0 and 3.0.",
+      "order_volume": 5.0,
+      "trade_volume": 5.0
+    },
+    {
+      "product_code": "VX",
+      "side": "Sell",
+      "order_ids": [
+        210447334
+      ],
+      "trade_ids": [
+        161647334
+      ],
+      "match_type": "1-to-1",
+      "confidence": 1,
+      "reasoning": "1:1 match for order 210447334 and trade 161647334 with volume 1.0.",
+      "order_volume": 1.0,
+      "trade_volume": 1.0
+    },
+    {
+      "product_code": "VX",
+      "side": "Sell",
+      "order_ids": [
+        210547334
+      ],
+      "trade_ids": [
+        162347334
+      ],
+      "match_type": "1-to-1",
+      "confidence": 1,
+      "reasoning": "1:1 match for order 210547334 and trade 162347334 with volume 3.0.",
+      "order_volume": 3.0,
+      "trade_volume": 3.0
+    },
+    {
+      "product_code": "VX",
+      "side": "Sell",
+      "order_ids": [
+        210647334,
+        210147334,
+        210847334
+      ],
+      "trade_ids": [
+        161147334,
+        161747334,
+        162647334
+      ],
+      "match_type": "many-to-many",
+      "confidence": 1,
+      "reasoning": "N:1 match for orders 210647334 (1.0), 210147334 (1.0), and 210847334 (1.0) aggregating to trade volumes 1.0, 1.0, and 1.0.",
+      "order_volume": 3.0,
+      "trade_volume": 3.0
+    },
+    {
+      "product_code": "VX",
+      "side": "Sell",
+      "order_ids": [
+        211147334
+      ],
+      "trade_ids": [
+        161947334
+      ],
+      "match_type": "1-to-1",
+      "confidence": 1,
+      "reasoning": "1:1 match for order 211147334 and trade 161947334 with volume 3.0.",
+      "order_volume": 3.0,
+      "trade_volume": 3.0
+    },
+    {
+      "product_code": "VX",
+      "side": "Sell",
+      "order_ids": [
+        211047334
+      ],
+      "trade_ids": [
+        162447334
+      ],
+      "match_type": "1-to-1",
+      "confidence": 1,
+      "reasoning": "1:1 match for order 211047334 and trade 162447334 with volume 1.0.",
+      "order_volume": 1.0,
+      "trade_volume": 1.0
+    }
+  ],
+  "unmatched_orders": [],
+  "unmatched_trades": [
+    162147334,
+    160947334,
+    160147334,
+    159747334,
+    160547334,
+    161347334,
+    161847334,
+    163047334,
+    162247334,
+    161047334,
+    161547334,
+    160347334,
+    159147334,
+    160747334,
+    162747334,
+    161247334,
+    162047334,
+    159647334,
+    160447334,
+    159247334,
+    158847334,
+    160847334,
+    162847334
+  ],
+  "review_queue": [],
+  "total_matched": 7,
+  "total_orders_processed": 10,
+  "total_trades_processed": 33
+}
