@@ -17,6 +17,8 @@ OPENAI_API_KEY=sk-...
 
 python run_poc.py --sample nb_of_tests
 
+```
+
 1. **GenAI Semantic Enrichment**: GPT-4 extracts structured information from messy reference fields
 2. **Probabilistic Matching**: Soft confidence scores instead of hard rules
 3. **Multi-Scenario Support**: Handles 1:1, N:1, 1:N, and N:M matching
